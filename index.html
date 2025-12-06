@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lottus: Tecnología y Agua para la Vida</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos específicos para la página de inicio */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('placeholder-water-tech.jpg') center center no-repeat;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Usar color azul para simular agua limpia si no tienes imagen */
+        .hero {
+            background: linear-gradient(135deg, var(--color-primary), #007BFF);
+        }
+
+        .hero-content {
+            color: var(--color-white);
+            z-index: 10;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: var(--color-white);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .section-lotus {
+            background-color: var(--color-white);
+        }
+
+        .lotus-symbolism {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .mission-vision-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .box {
+            flex: 1;
+            padding: 30px;
+            background-color: var(--color-light);
+            border-radius: 10px;
+            border-top: 5px solid var(--color-accent);
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <span class="logo">LOTTUS</span>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="tecnologia.html">Tecnología</a></li>
+                    <li><a href="impacto.html">Impacto</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>LOTTUS: Donde la tecnología se convierte en agua para la vida.</h1>
+            <p>Captación y Purificación Solar con Monitoreo IoT para un futuro autosustentable.</p>
+            <a href="tecnologia.html" class="btn btn-primary">Conoce Nuestra Solución</a>
+        </div>
+    </section>
+
+    <section class="section section-lotus">
+        <h2>Conócenos: El Símbolo Lottus</h2>
+        <p class="lotus-symbolism">
+            El nombre **Lottus** proviene de la flor de loto, que simboliza **pureza, renacimiento y superación**. Al
+            igual que la planta, buscamos mantener la pureza en nuestros objetivos y renacer con soluciones innovadoras
+            para la crisis hídrica.
+        </p>
+
+        <div class="mission-vision-container">
+            <div class="box">
+                <h3>Misión</h3>
+                <p>Diseñar e implementar una solución integral de infraestructura hídrica comunitaria que opere bajo un
+                    esquema de autosustentabilidad energética (solar) e integrando una arquitectura de sensores IoT para
+                    garantizar la calidad y eficiencia del servicio.</p>
+            </div>
+            <div class="box">
+                <h3>Visión</h3>
+                <p>Ser el estándar de referencia en soluciones de autosuficiencia hídrica en Latinoamérica, eliminando
+                    la dependencia de fuentes externas y promoviendo la seguridad sanitaria en comunidades vulnerables.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacto">
+        <div class="footer-contact">
+            <p>Dirección: MEX 35, 54835 Villa Marín, Estado de México</p>
+            <p>Teléfono: 55 78337137</p>
+            <p>Correo electrónico: <a href="mailto:lottusesvida@lottus.com">lottusesvida@lottus.com</a></p>
+            <p>&copy; 2025 Lottus. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

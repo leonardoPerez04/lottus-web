@@ -1,0 +1,239 @@
+/* styles.css */
+
+/* Variables de Color */
+:root {
+    --color-primary: #0A2B42;
+    /* Azul Profundo / Tecnología */
+    --color-secondary: #1DB954;
+    /* Verde / Sostenibilidad */
+    --color-accent: #FFC107;
+    /* Amarillo Dorado / Solar */
+    --color-text: #343A40;
+    /* Texto oscuro */
+    --color-light: #F8F9FA;
+    /* Fondo claro */
+    --color-white: #FFFFFF;
+}
+
+/* Base y Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* Se asume Montserrat o similar, si no, usa 'Arial, sans-serif' */
+    color: var(--color-text);
+    background-color: var(--color-light);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--color-primary);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-primary);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+/* --- Barra de Navegación (Header) --- */
+.header {
+    background-color: var(--color-primary);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-white);
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: var(--color-white);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 5px 10px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s, color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-accent);
+    border-bottom: 2px solid var(--color-accent);
+}
+
+/* --- Botones --- */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border: 2px solid var(--color-secondary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Contenedor de Secciones General --- */
+.section {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--color-accent);
+    margin: 10px auto 0;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer-contact p {
+    margin: 5px 0;
+}
+
+.footer-contact a {
+    color: var(--color-accent);
+}
+
+.footer-contact a:hover {
+    color: var(--color-secondary);
+}
+
+/* --- Estilo de Tarjetas/Cards (Para tecnología e impacto) --- */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: var(--color-white);
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    flex: 1 1 300px;
+    /* Base de 300px, flexible */
+    transition: transform 0.4s, box-shadow 0.4s;
+    text-align: left;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--color-secondary);
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+.card-icon {
+    font-size: 3rem;
+    /* Usaremos íconos de texto como ejemplo: 💧 ☀️ 📊 */
+    color: var(--color-accent);
+}
+
+/* Responsividad básica */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        /* Simplificando nav para móvil, se usaría un menú hamburguesa en un proyecto real */
+    }
+
+    .nav-container {
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .section {
+        padding: 60px 15px;
+    }
+
+    .cards-container {
+        flex-direction: column;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}

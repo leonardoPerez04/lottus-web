@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impacto y Oportunidad de Inversión Lottus</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos específicos de Impacto e Inversión */
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .impact-item {
+            background-color: var(--color-white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            border-bottom: 5px solid var(--color-secondary);
+        }
+
+        .impact-item h3 {
+            color: var(--color-primary);
+            font-size: 1.8rem;
+            margin-top: 15px;
+        }
+
+        .impact-value {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--color-accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Sección de Inversión */
+        .investment-section {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 60px 20px;
+            margin-top: 60px;
+            border-radius: 15px;
+        }
+
+        .investment-section h2 {
+            color: var(--color-accent);
+            padding-bottom: 0;
+        }
+
+        .investment-section h2::after {
+            display: none;
+        }
+
+        .investment-points {
+            list-style: none;
+            text-align: left;
+            max-width: 800px;
+            margin: 30px auto 40px;
+        }
+
+        .investment-points li {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .investment-points li span {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--color-secondary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <span class="logo">LOTTUS</span>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tecnologia.html">Tecnología</a></li>
+                    <li><a href="impacto.html" class="active">Impacto</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2>Impacto Social, Ambiental y Económico</h2>
+        <p>LOTTUS no es solo un proyecto de inversión; es una inversión en la transformación social y la resiliencia
+            hídrica de nuestra comunidad.</p>
+
+        <div class="impact-grid">
+            <div class="impact-item">
+                <span class="impact-value">🌱</span>
+                <h3>Ambiental</h3>
+                <p>Prevención de la erosión del suelo y disminución de la contaminación de cuerpos de agua por la
+                    reducción del escurrimiento superficial.</p>
+                <p><strong>Meta:</strong> Reducción de 10,000+ toneladas de plástico (garrafones) evitadas.</p>
+            </div>
+
+            <div class="impact-item">
+                <span class="impact-value">👥</span>
+                <h3>Social</h3>
+                <p>Mejora directa de la salud pública, seguridad hídrica y acceso al agua para familias. Impulsamos la
+                    educación y conciencia ambiental.</p>
+                <p><strong>Meta:</strong> Agua potable garantizada a 40+ personas por cada $50,000 MXN invertidos.</p>
+            </div>
+
+            <div class="impact-item">
+                <span class="impact-value">💰</span>
+                <h3>Económico</h3>
+                <p>Ahorro económico significativo para los usuarios al eliminar la dependencia de pipas y garrafones.
+                    Menor inversión en infraestructura pública.</p>
+                <p><strong>Estimación:</strong> $12.9 millones en ahorros comunitarios anuales estimados.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section investment-section">
+        <h2>Oportunidad de Inversión</h2>
+        <p>Únete a LOTTUS y sé parte de una solución escalable y sostenible.</p>
+
+        <ul class="investment-points">
+            <li><span>✅</span> Impacto Directo: Tu inversión se traduce inmediatamente en agua potable para la
+                comunidad.</li>
+            <li><span>✅</span> Modelo Escalable: El sistema es replicable en toda Latinoamérica, asegurando
+                crecimiento.</li>
+            <li><span>✅</span> Alianzas Estratégicas: Contamos con el respaldo y vinculación con IPN, SEDEMA e IMTA.
+            </li>
+            <li><span>✅</span> Mercado Creciente: La crisis hídrica asegura una demanda constante y en aumento.</li>
+        </ul>
+
+        <a href="index.html#contacto" class="btn btn-primary"
+            style="background-color: var(--color-accent); border-color: var(--color-accent); color: var(--color-primary);">Contáctanos
+            para Invertir</a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-contact">
+            <p>Teléfono: 55 78337137 | Correo: <a href="mailto:lottusesvida@lottus.com">lottusesvida@lottus.com</a></p>
+            <p>Proyecto desarrollado por Equipo 2 (3TM1) - IPN UPIITA &copy; 2025.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

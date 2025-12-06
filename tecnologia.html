@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología Lottus: Purificación Solar e IoT</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos específicos de Tecnología */
+        .tech-intro {
+            background-color: var(--color-white);
+            padding: 60px 20px;
+        }
+
+        .nom-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .nom-table th,
+        .nom-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+        }
+
+        .nom-table th {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            font-weight: 600;
+        }
+
+        .nom-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .card-icon.iot {
+            color: #007bff;
+        }
+
+        .card-icon.solar {
+            color: var(--color-accent);
+        }
+
+        .card-icon.purify {
+            color: #8e24aa;
+        }
+
+        .iot-list {
+            list-style: none;
+            text-align: left;
+            padding-left: 20px;
+            margin-top: 15px;
+        }
+
+        .iot-list li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .iot-list li::before {
+            content: '✓';
+            color: var(--color-secondary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <span class="logo">LOTTUS</span>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tecnologia.html" class="active">Tecnología</a></li>
+                    <li><a href="impacto.html">Impacto</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section tech-intro">
+        <h2>Nuestra Solución Híbrida: Agua Pura, Energía Limpia</h2>
+        <p>Hemos integrado un sistema de potabilización híbrido para maximizar la eficiencia y minimizar los costos
+            operativos a largo plazo, eliminando la dependencia energética total.</p>
+
+        <div class="cards-container">
+            <div class="card">
+                <span class="card-icon solar">☀️</span>
+                <h3>Purificación Solar</h3>
+                <p>Utilizamos la radiación solar para la desinfección, mejorando el período de recuperación de la
+                    inversión y ofreciendo una relación costo-beneficio superior a sistemas eléctricos tradicionales.
+                </p>
+                <p><strong>Clave:</strong> Autosustentabilidad y bajo costo operativo.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon iot">📊</span>
+                <h3>Monitoreo Inteligente (IoT)</h3>
+                <p>Una arquitectura de sensores basada en el Internet de las Cosas proporciona transparencia, eficiencia
+                    y seguridad sanitaria en tiempo real. </p>
+                <ul class="iot-list">
+                    <li>Detectar turbidez anormal.</li>
+                    <li>Monitorear niveles bajos de agua.</li>
+                    <li>Monitorear pH para anticipar riesgos.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <span class="card-icon purify">💧</span>
+                <h3>Cumplimiento NOM-127</h3>
+                <p>La operación de nuestro sistema se rige por la **NOM-127-SSA1-2021** (Calidad del Agua), asegurando
+                    que el agua purificada cumpla con todos los parámetros requeridos para el consumo humano.</p>
+                <a href="#nom-standards" style="color: var(--color-secondary); font-weight: bold;">Ver Parámetros
+                    Críticos</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="nom-standards" style="background-color: var(--color-light);">
+        <h2>Cumplimiento con la NOM-127-SSA1-2021</h2>
+        <p>Garantizamos que el agua producida por Lottus cumpla con los límites máximos permisibles para agua potable en
+            México.</p>
+
+        <table class="nom-table">
+            <thead>
+                <tr>
+                    <th>Parámetro</th>
+                    <th>Límite (NOM-127)</th>
+                    <th>Importancia</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>**E. coli Coliformes**</td>
+                    <td>Ausencia total</td>
+                    <td>Seguridad microbiológica</td>
+                </tr>
+                <tr>
+                    <td>**Turbiedad**</td>
+                    <td>3.0 - 5.0 UNT</td>
+                    <td>Eficiencia de desinfección solar</td>
+                </tr>
+                <tr>
+                    <td>**PH**</td>
+                    <td>6.5 - 8.5</td>
+                    <td>Neutralidad para consumo</td>
+                </tr>
+                <tr>
+                    <td>**Cloro residual**</td>
+                    <td>0.2 - 1.5 mg/L</td>
+                    <td>Prevención de recontaminación (post-purificación)</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-contact">
+            <p>Teléfono: 55 78337137 | Correo: <a href="mailto:lottusesvida@lottus.com">lottusesvida@lottus.com</a></p>
+            <p>Proyecto desarrollado por Equipo 2 (3TM1) - IPN UPIITA &copy; 2025.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
